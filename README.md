@@ -22,9 +22,9 @@
 <a href=""><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" width=40 height=40></a>
 <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a>
 <a href=""><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" width=40 height=40></a>
+<!-- <br>
 <br>
-<br>
-<img src="https://64.media.tumblr.com/4c8e1b02a637f4bbe0087375fb26f19c/450ad59165c94794-f2/s540x810/69087c65212a7c46b4db38e185a27d8e7a2dec02.gifv" style="border: 2px solid red" width="640px" height="340">
+<img src="https://64.media.tumblr.com/4c8e1b02a637f4bbe0087375fb26f19c/450ad59165c94794-f2/s540x810/69087c65212a7c46b4db38e185a27d8e7a2dec02.gifv" style="border: 2px solid red" width="640px" height="340"> -->
 
 <!-- 
 <h3 align=left>You can support me on</h3>
